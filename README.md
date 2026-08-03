@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm Raxa 👋</h1>
+<h1 align="center">Hi there, I'm Muhammad Raza 👋</h1>
 <h3 align="center">Designer & Creative Developer — building interfaces that feel as good as they look</h3>
 
 <p align="center">
